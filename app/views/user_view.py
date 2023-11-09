@@ -1,7 +1,7 @@
 # app/views/user_view.py
 from flask import jsonify
 from app.controllers.user_controller import UserController
-
+from PyPDF2 import PdfFileReader
 user_controller = UserController()  # Pass mongo_db object during instantiation
 
 class UserView:
@@ -31,3 +31,5 @@ class UserView:
             return jsonify({'message': 'User deleted successfully', 'delete_count': user_deleted}), 200
         else:
             return jsonify({'message': 'User not found'}), 404
+        
+

@@ -332,14 +332,14 @@
         },
         {
             "tag": "wt",
-            "patterns": ["whats up?"],
+            "patterns": ["PRAKVI TECHNO SOLUTIONS PRIVATE TIMITEDBranch Officq ffice # 3, Second Floor, R V Plaza, Mumbai Naka, Nashik - 422AU MaharashtraCl N : U7 41LODI2015PTC29L9O2Confirmation LetterDate: 31st October 2023Private and ConfidentialTo,Gaurav Dilip ChaughuleNashikDear Gaurav,Congratulations! On successful completion of your Probation Period & we here byconfirm your Employment w.e.f. 31st October 2023.We look forward to working with you over the coming months and years. The terms andconditions of employment set out in your original Letter of Appointment will continue toapply to your ongoing position.Thank you for your contribution to Prakvi Techno Solutions Private Limited.Yours sincerely,FoT PRAKVI TECHNO SOLUTI S PVT. LTf)Rashmi KachiSenior Manager - HR & AchtsHead Office: 1899, Ground Floor; Uday Chand Marg KotlaMubarakpur New Delhi, South Delhi 110049ffi3),),f$!"],
             "responses": ["Nothing special, How about you?"],
             "context": [""]
         },
         {
-            "tag": "wt",
-            "patterns": ["jevan zal ka?", "jevan zal ka", "jevan", "jevla ka", "jevala ka", "jevli ka", "jevali ka"],
-            "responses": ["Mi bot ahe, jevan nahi karat, Tuz zal ka?"],
+            "tag": "text",
+            "patterns": ["PRAKVI TECHNO SOLUTIONS PRIVATE TIMITED Branch Officq ffice # 3, Second Floor, R V Plaza, Mumbai Naka, Nashik - 422 AU Maharashtra Cl N : U 741 10DL2015PTC29L9O? Confirmation Letter Date: 31st Octob er 2023 Private and Confidential To, Hitesh Viiay Pawar Nashik Dear Hitesh, Congratulations! On successful completion of your Probation Period & we here by confirm your Employment w.e.f. 31st October 2O23. We look forward to working with you over the coming months and years. The terms and conditions of employment set out in your original Letter of Appointment will continue to apply to your ongoing position. Thank you for your contribution to Prakvi Techno Solutions Private Limited. Yours sincerely, FoT PRAKVI TECHNO SIONS PVT. LTD Rashmi Kachi Senior Manager-HR CCOUNTSffi4 Head Office: 1899, Ground Floor, Uday Chand Marg KotlaMubarakpur New Delhi, South Delhi 110049"],
+            "responses": ["It seems you've provided a text that looks like a confirmation letter or document. Is there anything specific you'd like to do with this text, or do you have any questions related to it? Please provide more context or let me know what you'd like assistance with regarding this text."],
             "context": [""]
         }
     ]

@@ -1,13 +1,16 @@
 # run.py
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify,render_template
 from app.controllers.user_controller import UserController
 from app.controllers.auth_controller import AuthController
 from app.controllers.chat_controller import ChatController
+from app.controllers.upload_Controller import UploadController
 from app.views.user_view import UserView
 from app.views.auth_view import AuthView
 from app.views.chat_view import ChatView
+from app.views.upload_view import UploadView
 from flask_cors import CORS, cross_origin
 import jwt
+from PyPDF2 import PdfReader
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = 'your_secret_key'
@@ -17,12 +20,14 @@ CORS(app)
 user_controller = UserController()
 auth_controller = AuthController()
 chat_controller = ChatController()
+upload_controller=UploadController()
 user_view = UserView(user_controller)
 auth_view = AuthView(auth_controller)
 chat_view = ChatView(chat_controller)
-
+upload_view=UploadView(upload_controller)
 
 # Routes
+
 
 @app.route('/auth/login', methods=['POST'])
 def login():
@@ -78,6 +83,32 @@ def chat():
 @app.route('/chat', methods=['GET'])
 def get_chats():
     return chat_view.get_chats()
+
+@app.route('/upload', methods=['POST'])
+def upload_file():
+    if request.method == 'POST':
+        pdf_file = request.files['pdf_file']
+        if pdf_file:
+            pdf_text = upload_view.extract_text_from_pdf(pdf_file)
+            return pdf_text
+        else:
+            return "No file selected"
+        
+
+@app.route('/upload', methods=['GET'])
+def get_Text():
+    return upload_view.get_text()
+     
+
+@app.route('/upload/image', methods=['POST'])
+def upload_image():
+    if request.method == 'POST':
+        image_file = request.files['image_file']
+        if image_file:
+            image_text = upload_view.extract_text_from_image(image_file)
+            return image_text
+        else:
+            return "No file selected"    
 
 if __name__ == '__main__':
     app.run(debug=True)
